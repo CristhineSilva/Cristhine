@@ -1,4 +1,4 @@
-# # Hi, I'm Cristhine Silva
+# Hi, I'm Cristhine Silva
 
  **Systems Development Technician Student**\
 🇧🇷 Brazil
