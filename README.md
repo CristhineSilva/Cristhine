@@ -14,8 +14,8 @@ I enjoy creating **websites and applications**, exploring new technologies, and 
 ---
 
 ## Linkedin
+https://www.linkedin.com/in/cristhine-silva-2a10a2453/
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/cristhine-silva-2a10a2453/](https://www.linkedin.com/in/cristhine-silva-2a10a2453/) ">   \</a> \</p>
 
 ---
 
